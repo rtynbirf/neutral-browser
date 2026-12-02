@@ -1,7 +1,7 @@
 name: INV-WITNESS — свидетель инвентаризации
 on:
   schedule:
-    - cron: "46 2 * * 1"
+    - cron: "45 5 * * 1"
   workflow_dispatch:
 permissions:
   contents: write
@@ -9,7 +9,7 @@ jobs:
   witness:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # был v7 — канон М-28
       - name: СВИДЕТЕЛЬСТВО (живой счёт, ни одной цифры из README без сверки)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

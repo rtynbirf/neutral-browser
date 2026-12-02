@@ -23,7 +23,7 @@ on:
   pull_request:
   schedule:
     # еженедельный пересмотр advisories (новые RustSec-записи ловятся и на покое)
-    - cron: "23 3 * * 1"
+    - cron: "39 5 * * 1"
 
 jobs:
   cargo-deny:

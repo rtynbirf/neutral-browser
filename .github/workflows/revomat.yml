@@ -7,7 +7,7 @@ name: РЕВО-АВТОМАТ КАНОНА
 # уже отвечает РЕВО АВТОПИЛОТ — один гейт на класс события, гонка самозаписей снята.
 on:
   schedule:
-    - cron: "42 3 * * *"
+    - cron: "43 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,7 +18,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
       REVOMAT_NUM: "11"
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # был v7 — канон М-28
         with:
           fetch-depth: 0
       - name: СВЕРКА гейтов канона → КУЗНЯ/ЗДРАВИЕ
