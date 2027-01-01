@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "neutral-browser",
@@ -393,6 +393,12 @@
   }
  ],
  "flesh": [
+  {
+   "name": "fond-host",
+   "desc": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров",
+   "lang": "Python",
+   "cluster": ""
+  },
   {
    "name": "global-practice-atlas",
    "desc": "Глобальный атлас практик 2026 (v1.6): 1145 живых позиций из 1154 строк, 9 поглощений с сохранением строк; РЕЛОМАТ 43/43 · 11/11; сверка полным текстом PDF; open_fields=0",
